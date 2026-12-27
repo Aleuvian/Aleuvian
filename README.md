@@ -15,6 +15,8 @@ Feel free to reach out and ask me questions about any of the topics above, anyth
 - Various Discord Bots
 
 ## Past Projects:
+- Wright State Esports ggLeap Deployment
+    - A total reimage of 25 computers, writing custom installscripts for easier deployment across all systems, and deployment of the ggLeap Kiosk software.
 - GameHub IXEHL2RP Helix Schema
     - A fork of BloodyCop's IXEHL2RP schema for serious Half-Life 2 roleplay in Garry's Mod.
 - [ROBLOX City 17 (2015)](https://www.youtube.com/watch?v=K-7MFc1Xqak)
