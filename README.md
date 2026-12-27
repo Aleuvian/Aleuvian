@@ -1,6 +1,6 @@
 # Aleuvian;
 
-Hello, I'm Jordan! I'm the Club Secretary and Systems Admin for Wright State's Esports Club, Senior Student Assistant at the CaTS Help Desk, and an expert on Discord security, server setup, and safety policies!
+Hello, I'm Jordan! I'm the Club President and Systems Admin for Wright State's Esports Club, Senior Student Assistant at the CaTS Help Desk, and an expert on Discord security, server setup, and safety policies!
 
 Feel free to reach out and ask me questions about any of the topics above, anything I've made below, and if you're interested in Esports setup, administration, or facility standards I would love to talk your ear off about it!
 
